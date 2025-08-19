@@ -10,7 +10,6 @@ I enjoy working across the stack, but I’m most passionate about **front-end de
 - 💬 Ask me about **SCSS, JavaScript animations, CMS customization, and web performance optimization**  
 - ⚡ Fun fact: I'm a visual thinker – I love turning complex ideas into simple, intuitive designs.
 
----
 
 ## 🛠️ Tech Stack  
 
